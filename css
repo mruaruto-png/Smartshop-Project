@@ -1,0 +1,19 @@
+src/
+  App.jsx
+  main.jsx
+  index.css
+  sampleData/
+    mockProducts.js
+  components/
+    Navbar.jsx
+    ProductSearch.jsx
+    ProductCard.jsx
+    DiscountBadge.jsx
+    PriceHistory.jsx
+    ReviewSummary.jsx
+    Alerts.jsx
+  pages/
+    Home.jsx
+    ProductPage.jsx
+    Profile.jsx
+    AlertsPage.jsx
